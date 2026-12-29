@@ -1,23 +1,25 @@
 ---
 name: pr-description
-description: Writes pull request descriptions. Use when creating a PR, writing a PR, or when the user asks to summarize changes for a pull request.
+description: Skriver beskrivningar till pull requests. Använd när en PR skapas, när en PR skrivs, när en befintlig PR-beskrivning ska uppdateras, eller när användaren ber om en sammanfattning av ändringar till en pull request.
 ---
 
-When writing a PR description:
+När du skriver en PR-beskrivning:
 
-1. Run `git diff main...HEAD` to see all changes on this branch
-2. Write a description following this format:
+1. Ta fram alla ändringar som PR:en gäller:
+   - **Ny PR från den aktuella grenen:** kör `git diff main...HEAD`.
+   - **PR som redan finns, även om den är mergad eller grenen är borttagen:** kör `gh pr diff <nummer>`. Den visar PR:ens egen diff, också efter merge. Kör inte `git diff main...HEAD` i det här fallet, eftersom den blir tom eller visar fel ändringar när du står på `main` efter en merge.
+2. Skriv en beskrivning i det här formatet:
 
-## What
+## Vad
 
-One sentence explaining what this PR does.
+En mening som förklarar vad PR:en gör.
 
-## Why
+## Varför
 
-Brief context on why this change is needed
+Kort bakgrund till varför ändringen behövs.
 
-## Changes
+## Ändringar
 
-- Bullet points of specific changes made
-- Group related changes together
-- Mention any files deleted or renamed
+- Punkter med de konkreta ändringarna
+- Gruppera ändringar som hör ihop
+- Nämn filer som tagits bort eller bytt namn
