@@ -1,7 +1,8 @@
 string[] firstNames =
 [
     "Nora", "Jakob", "Ingrid", "Håkon", "Sigrid",
-    "Ole", "Solveig", "Bjørn", "Kari", "Knut"
+    "Ole", "Solveig", "Bjørn", "Kari", "Knut",
+    "Astrid", "Sindre"
 ];
 
 string[] lastNames =
@@ -13,7 +14,8 @@ string[] lastNames =
 string[] cities =
 [
     "Oslo", "Bergen", "Trondheim", "Stavanger", "Drammen",
-    "Fredrikstad", "Kristiansand", "Tromsø", "Ålesund", "Bodø"
+    "Fredrikstad", "Kristiansand", "Tromsø", "Ålesund", "Bodø",
+    "Lillehammer", "Hamar"
 ];
 
 Console.OutputEncoding = System.Text.Encoding.UTF8;
